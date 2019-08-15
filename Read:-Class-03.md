@@ -4,8 +4,10 @@
        * Capture calls
        * Set return values
        * Change the implementation
+
 **Dependency Injection**
 * Passing it directly as an argument to the function you are testing
+
 **Mocking Modules and Functions**
 * jest.fn: Mock a function
 * jest.mock: Mock a module
