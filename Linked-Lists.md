@@ -19,6 +19,6 @@ current = current.next
   head to guarantee you are starting from the beginning of the linked list.
 
 * **What does a linked list look like**
-        1 -> 2 -> 3 -> 4 -> 5
-      Head                  Tail
+*        1 -> 2 -> 3 -> 4 -> 5
+*      Head                  Tail
 * A item in a linked list is called a node
