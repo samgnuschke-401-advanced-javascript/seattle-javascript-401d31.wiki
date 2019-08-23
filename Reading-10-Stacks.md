@@ -1,0 +1,17 @@
+### Stacks and Queues
+**Stacks consist of nodes**
+*Common actions in stacks
+   *push
+   * pop
+   * top
+   * peek
+* FILO concept: First In Last Out
+* LIFO concept: Last In First Out\
+
+**Common terminology for a queue is**
+* Enqueue - Nodes or items that are added to the queue.
+* Dequeue - Nodes or items that are removed from the queue.
+* Front - This is the front/first node of the queue.
+* Rear - This is the rear/last node of the queue.
+* Peek - When you Peek you will view the Top node in the stack. If the stack is empty, and you don’t Peek, you will receive 
+  a NullReferenceException
