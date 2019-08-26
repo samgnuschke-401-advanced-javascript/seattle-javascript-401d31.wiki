@@ -1,4 +1,5 @@
 1. PINPOINT YOUR VALUES
+
 **To investigate what’s truly important to you, answer the questions below (expanded from a set in Life Reimagined, Berrett-Koehler, 2013). Take your time. Go from your gut. And write them down on the back.**
 1. Desire for a more stable life
 2. Background noise/thoughts
@@ -11,6 +12,7 @@
 9. Because ive always had a love for the escape that fantasy gives me. 
 
 2. CONSIDER YOUR OPTIONS
+
 **WHAT HAVE YOU DECIDED IS YOUR PURPOSE?**
 **Now, connect each possibility with as many or few core values as apply.**
 **You’re looking for the opportunity that best matches your values.**
@@ -19,6 +21,7 @@
 3.
 4.
 5.
+
 **List your core values based on your answers to #1 Core values are your foundational beliefs, ways to think and act that are more important to you than anything else. List your opportunities Think small as well as big or medium, personal as well as professional, dreams as well as realities.**
 **1. Positivity**
 2. Optimism
